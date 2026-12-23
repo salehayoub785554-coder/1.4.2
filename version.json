@@ -1,0 +1,6 @@
+{
+  "version": "1.4.2",
+  "apkUrl": "https://github.com/salehayoub78554-coder/EL-D5LA22/releases/latest",
+  "notes": "إصلاح عاجل v1.4.2: حل مشكلة توقف شاشة البداية (ReferenceError: PLACES) وربط صوت كل لعبة عند فتحها مع تأمين إخفاء شاشة التحميل.",
+  "forceUpdate": false
+}
